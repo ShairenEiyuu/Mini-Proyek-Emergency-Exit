@@ -1,0 +1,239 @@
+{
+  "ruangan": [
+    {
+      "id": "R201",
+      "nama": "Ruang 201",
+      "jenis": "Ruangan",
+      "lantai": "Lantai 2",
+      "aktif": true
+    },
+    {
+      "id": "R202",
+      "nama": "Ruang 202",
+      "jenis": "Ruangan",
+      "lantai": "Lantai 2",
+      "aktif": true
+    },
+    {
+      "id": "COR-B",
+      "nama": "Koridor B",
+      "jenis": "Koridor",
+      "lantai": "Lantai 2",
+      "aktif": true
+    },
+    {
+      "id": "COR-C",
+      "nama": "Koridor C",
+      "jenis": "Koridor",
+      "lantai": "Lantai 2",
+      "aktif": true
+    },
+    {
+      "id": "ST-1",
+      "nama": "Tangga 1",
+      "jenis": "Tangga",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "ST-2",
+      "nama": "Tangga 2",
+      "jenis": "Tangga",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "COR-A",
+      "nama": "Koridor A",
+      "jenis": "Koridor",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "LOBI",
+      "nama": "Lobi",
+      "jenis": "Ruangan",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "R101",
+      "nama": "Ruang 101",
+      "jenis": "Ruangan",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "EXIT-A",
+      "nama": "Pintu Keluar A",
+      "jenis": "Pintu Keluar",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "EXIT-B",
+      "nama": "Pintu Keluar B",
+      "jenis": "Pintu Keluar",
+      "lantai": "Lantai 1",
+      "aktif": true
+    },
+    {
+      "id": "RKODOK",
+      "nama": "Kodok",
+      "jenis": "Ruangan",
+      "lantai": "Lantai 2",
+      "aktif": true
+    }
+  ],
+  "koneksi": {
+    "R201": [
+      "COR-B",
+      "R202"
+    ],
+    "R202": [
+      "COR-C",
+      "R201"
+    ],
+    "COR-B": [
+      "R201",
+      "ST-1",
+      "RKODOK"
+    ],
+    "COR-C": [
+      "R202",
+      "ST-2",
+      "RKODOK"
+    ],
+    "ST-1": [
+      "COR-B",
+      "COR-A"
+    ],
+    "ST-2": [
+      "COR-C",
+      "LOBI"
+    ],
+    "COR-A": [
+      "ST-1",
+      "R101",
+      "EXIT-A",
+      "LOBI"
+    ],
+    "LOBI": [
+      "ST-2",
+      "COR-A",
+      "EXIT-B"
+    ],
+    "R101": [
+      "COR-A"
+    ],
+    "EXIT-A": [
+      "COR-A"
+    ],
+    "EXIT-B": [
+      "LOBI"
+    ],
+    "RKODOK": [
+      "COR-B",
+      "COR-C"
+    ]
+  },
+  "jalur_tutup": [
+    [
+      "COR-C",
+      "RKODOK"
+    ]
+  ],
+  "penghuni": [
+    {
+      "id": "P001",
+      "nama": "Andi",
+      "ruangan_awal": "R201",
+      "ruangan_sekarang": "EXIT-A",
+      "status": "Sudah Dievakuasi"
+    },
+    {
+      "id": "P002",
+      "nama": "Budi",
+      "ruangan_awal": "R202",
+      "ruangan_sekarang": "EXIT-B",
+      "status": "Sudah Dievakuasi"
+    },
+    {
+      "id": "P003",
+      "nama": "Citra",
+      "ruangan_awal": "R101",
+      "ruangan_sekarang": "EXIT-A",
+      "status": "Sudah Dievakuasi"
+    }
+  ],
+  "riwayat": [
+    {
+      "occupant_id": "P001",
+      "name": "Andi",
+      "result": "Berhasil",
+      "note": "Rute: R201 -> COR-B -> ST-1 -> COR-A -> EXIT-A"
+    },
+    {
+      "occupant_id": "P002",
+      "name": "Budi",
+      "result": "Berhasil",
+      "note": "Rute: R202 -> COR-C -> ST-2 -> LOBI -> EXIT-B"
+    },
+    {
+      "occupant_id": "P003",
+      "name": "Citra",
+      "result": "Berhasil",
+      "note": "Rute: R101 -> COR-A -> EXIT-A"
+    }
+  ],
+  "posisi": {
+    "R201": [
+      120,
+      75
+    ],
+    "R202": [
+      580,
+      75
+    ],
+    "COR-B": [
+      120,
+      150
+    ],
+    "COR-C": [
+      580,
+      150
+    ],
+    "ST-1": [
+      120,
+      270
+    ],
+    "ST-2": [
+      580,
+      270
+    ],
+    "COR-A": [
+      280,
+      270
+    ],
+    "LOBI": [
+      440,
+      270
+    ],
+    "R101": [
+      200,
+      375
+    ],
+    "EXIT-A": [
+      350,
+      375
+    ],
+    "EXIT-B": [
+      440,
+      375
+    ],
+    "RKODOK": [
+      250,
+      150
+    ]
+  }
+}
